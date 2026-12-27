@@ -5,7 +5,7 @@ subitizing project. It runs in the browser as a jsPsych page and needs no instal
 Every number on the site is computed live by `js/model.js`, which implements the same update
 rule as the FACEIT paper's `run.py`.
 
-**For Moe:** open the GitHub Pages link your supervisor sends you. That is all. Nothing is
+**For My Students:** open the GitHub Pages link your supervisor sends you. That is all. Nothing is
 recorded or sent anywhere. On the last page you can download your answers if you want to.
 
 ## What is inside (17 pages, about an hour; two sittings is fine)
